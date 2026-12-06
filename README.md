@@ -1,4 +1,5 @@
 # Example Voting App
+![CI](https://github.com/Jamesvean/example-voting-app/actions/workflows/ci.yml/badge.svg)
 
 A simple distributed application running across multiple Docker containers.
 
